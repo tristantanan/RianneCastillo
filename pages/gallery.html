@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06020b">
+  <title>Gallery · For My Love</title>
+  <link rel="icon" href="images/us2.jpg" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="background-layer">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div id="starfield"></div>
+  </div>
+
+  <main class="page-shell">
+    <a class="back-to-menu" href="../index.html#menu">← Back to menu</a>
+
+    <section class="content-section">
+      <div class="section-head">
+        <div>
+          <div class="section-label">Gallery</div>
+          <h2 class="screen-title">Pictures That Make Me Smile</h2>
+        </div>
+      </div>
+      <p class="screen-subtitle">Tap a memory to reveal it. 🤍</p>
+      <div class="gallery-grid">
+        <button class="gallery-card" data-title="Beautiful Overload" data-description="This picture was so random, but wow. look at you. I swear, you looked like a goddess here. Parang ikaw yung nagpapaliwanag sa picture, hindi yung ilaw. HAHAHA. You really have this way of making a simple photo become something special." data-image="images/love1.jpg">
+          <span class="card-title">Beautiful Overload</span>
+        </button>
+        <button class="gallery-card" data-title="Cutie Patootie" data-description="HAHAHAHA look at this little baby. I can't believe this super cute little girl grew up to be the person I know today. That smile is so adorable, parang wala pang ngipin HAHAHA. This is honestly one of my favorite baby pictures of you because you were already so cute even back then." data-image="images/love2.jpg">
+          <span class="card-title">Cutie Patootie</span>
+        </button>
+        <button class="gallery-card" data-title="First Photo" data-description="This is one of the first pictures you sent me, and honestly. look at you. You were just being simple here, no effort, no fancy poses, but somehow you still looked so beautiful. Like seriously, how is that even fair? HAHAHA. You were just casually sending a picture, while I was there thinking, Wait. why does she look this good?" data-image="images/love3.jpg">
+          <span class="card-title">First Photo</span>
+        </button>
+        <button class="gallery-card" data-title="Your Smile" data-description="Look at that smile. I swear, this picture is dangerous because your smile is way too beautiful. I could probably stare at this for hours and still say, Wow, ang ganda mo talaga. HAHAHA. Your smile has this magic that always makes me happy." data-image="images/love4.jpg">
+          <span class="card-title">Your Smile</span>
+        </button>
+        <button class="gallery-card" data-title="My Favorite Photo Of Us" data-description="HAHAHA this picture is definitely one of my favorites. Look at how I was staring at you here. Huling huli kung pano ako mamangha sa ganda mo eh HAHAHA. I don't even remember what I was thinking at that moment, but I know I was just really happy being there with you. This photo perfectly shows how much I enjoy every moment with you." data-image="images/love5.jpg">
+          <span class="card-title">My Favorite Photo Of Us</span>
+        </button>
+        <button class="gallery-card" data-title="Booth" data-description="This is our first photo booth picture together, and it will always be special to me. I remember how fun that day was because we also played at the arcade together. It was such a simple moment, but I really enjoyed every second of it because I was with you. The only sad part was. my poor bench bath disappeared that day. 😭" data-image="images/love6.jpg">
+          <span class="card-title">Booth</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+    <div class="lightbox-panel">
+      <button class="close-btn" id="close-lightbox">Close</button>
+      <div class="memory-preview" id="lightbox-preview">
+        <img id="lightbox-image" src="" alt="">
+      </div>
+      <h3 id="lightbox-title"></h3>
+      <p id="lightbox-description"></p>
+    </div>
+  </div>
+
+  <script src="pages.js"></script>
+</body>
+</html>

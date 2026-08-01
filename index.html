@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#06020b">
+  <title>For Rianne Catillo Only</title>
+  <link rel="icon" href="pages/images/us2.jpg" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="intro-overlay" class="intro-overlay" aria-hidden="true">
+    <div class="intro-backdrop"></div>
+    <div class="intro-stars" id="intro-stars"></div>
+    <div class="intro-heart-shell">
+      <div class="intro-heart" id="intro-heart"></div>
+    </div>
+    <div class="intro-message" id="intro-message" aria-live="polite"></div>
+  </div>
+
+  <div class="background-layer">
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div id="starfield"></div>
+    <div class="image-rain" id="image-rain" aria-hidden="true"></div>
+  </div>
+
+  <main class="app">
+    <section id="hero-screen" class="screen active">
+      <div class="panel">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="eyebrow">✦ made by me, just for you</div>
+            <h1>Hi, my honeybunch.</h1>
+            <p class="handwritten-note">Congratulations! You have successfully discovered the most exclusive website on the internet. Access is limited to one very special person. and yes, that's you. <br> <span class="highlight">I spent way too much time making this, so please pretend to be impressed.</span> <br> <span class="highlight">When you're ready, tap below and enjoy your VIP tour.</span></p>
+            <div class="btn-row">
+              <button class="primary-btn" id="unlock-btn">Open it up</button>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="polaroid-card">
+              <div class="polaroid-photo">
+                <img src="pages/images/beautiful.jpg" alt="Us">
+              </div>
+              <p class="polaroid-caption">my favorite person ❤️</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="passcode-screen" class="screen">
+      <div class="panel">
+        <h2 class="screen-title">Enter Our Code</h2>
+        <p class="screen-subtitle">This little world has one tiny security system: a 4-digit code. Good luck, hacker.</p>
+
+        <div class="passcode-area">
+
+          <div class="passcode-display" id="passcode-display" aria-hidden="true">
+            <div class="digit" data-index="0">&nbsp;</div>
+            <div class="digit" data-index="1">&nbsp;</div>
+            <div class="digit" data-index="2">&nbsp;</div>
+            <div class="digit" data-index="3">&nbsp;</div>
+          </div>
+
+          <div class="num-pad" id="num-pad" role="application" aria-label="Numeric keypad">
+            <button class="num-btn" data-value="1">1</button>
+            <button class="num-btn" data-value="2">2</button>
+            <button class="num-btn" data-value="3">3</button>
+            <button class="num-btn" data-value="4">4</button>
+            <button class="num-btn" data-value="5">5</button>
+            <button class="num-btn" data-value="6">6</button>
+            <button class="num-btn" data-value="7">7</button>
+            <button class="num-btn" data-value="8">8</button>
+            <button class="num-btn" data-value="9">9</button>
+            <span></span>
+            <button class="num-btn" data-value="0">0</button>
+            <button class="num-btn del" id="passcode-del">DEL</button>
+          </div>
+
+          <div class="message" id="passcode-message" role="status" aria-live="polite"></div>
+          <div class="btn-row">
+            <button class="ghost-btn" id="back-to-hero">Back</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="question-screen" class="screen">
+      <div class="panel heart-card">
+        <h2 class="screen-title">Do you love me?</h2>
+        <div class="emotion-illustration">
+          <img src="pages/images/canyou.png" alt="A heart animation">
+        </div>
+        <div class="btn-row">
+          <button class="primary-btn" id="yes-btn">Yes ❤️</button>
+          <button class="ghost-btn" id="no-btn">No 😒</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="yes-screen" class="screen">
+      <div class="panel heart-card">
+        <h2 class="screen-title">YAY! I LOVE YOU TOO ❤️</h2>
+        <div class="emotion-illustration">
+          <img src="pages/images/yeyy.png" alt="A heart animation">
+        </div>
+        <p class="screen-subtitle">My heart is officially happy now. Mission accomplished. Come on, let's continue exploring our little world together.</p>
+        <button class="primary-btn" id="proceed-btn">Proceed</button>
+      </div>
+    </section>
+
+    <section id="no-screen" class="screen">
+      <div class="panel heart-card">
+        <h2 class="screen-title">HUH?! TRY AGAIN 😠</h2>
+        <div class="emotion-illustration">
+          <img src="pages/images/no.png" alt="A heart animation">
+        </div>
+        <p class="screen-subtitle">Hmmm that answer seems a little suspicious. I think we need to try again. Be honest this time, okay?</p>
+        <button class="ghost-btn" id="go-back-btn">Go Back</button>
+      </div>
+    </section>
+
+    <section id="menu-screen" class="screen">
+      <div class="panel menu-panel">
+        <div class="section-label" style="text-align:center;">Pick a place to visit</div>
+        <h2 class="screen-title" style="text-align:center;">Where do you want to go, baby?</h2>
+        <p class="screen-subtitle" style="text-align:center;">Your adventure starts here. Pick whatever you want to explore first. Don't worry, you can always go back and check the other surprises waiting for you.</p>
+        <div class="menu-grid">
+          <a class="menu-card" href="pages/home.html">
+            <span class="menu-icon">🏠</span>
+            <span class="menu-title">Home</span>
+            <span class="menu-desc">A Little Place Where Our Memories Begin</span>
+          </a>
+          <a class="menu-card" href="pages/letter.html">
+            <span class="menu-icon">💌</span>
+            <span class="menu-title">My Letter</span>
+            <span class="menu-desc">Things My Heart Wants You To Know</span>
+          </a>
+          <a class="menu-card" href="pages/notes.html">
+            <span class="menu-icon">🌷</span>
+            <span class="menu-title">Notes For Her</span>
+            <span class="menu-desc">Little Reminders From Me To You</span>
+          </a>
+          <a class="menu-card" href="pages/songs.html">
+            <span class="menu-icon">🎵</span>
+            <span class="menu-title">Songs</span>
+            <span class="menu-desc">Melodies That Make Me Think Of You</span>
+          </a>
+          <a class="menu-card" href="pages/reminders.html">
+            <span class="menu-icon">✨</span>
+            <span class="menu-title">Things That Remind Me of You</span>
+            <span class="menu-desc">Little things that feel like you</span>
+          </a>
+          <a class="menu-card" href="pages/gallery.html">
+            <span class="menu-icon">📸</span>
+            <span class="menu-title">Gallery</span>
+            <span class="menu-desc">A Collection Of Us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
